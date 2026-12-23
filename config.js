@@ -2,7 +2,7 @@ window.OC = {
   "live": false,
   "ticker": "OC",
   "pair": "TRUMP",
-  "mint": "",
+  "mint": "2Y91hJZjZ9SxLa4VuBXVpty3qQGCb3MCCeqH9WkDpump",
   "x": "https://x.com/OC_Trump",
   "dex": ""
 };
