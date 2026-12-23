@@ -1,0 +1,4 @@
+[data-tour],[data-check],#menu,.tour-ad,.endcheck,.pager,#page,.pa,.case button,.zoom,.address,#navcoin{display:none!important}
+#navlinks{display:flex;position:static;flex-wrap:wrap;padding:0;gap:14px;box-shadow:none}
+nav{flex-wrap:wrap;height:auto;padding-block:14px}
+.frame{cursor:default}
